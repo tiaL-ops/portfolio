@@ -78,6 +78,7 @@ nav {
 .about-left { flex: 1.5; min-width: 300px; text-align: center; }
 #picLandy img { max-width: 100%; width: 700px; display: block; margin: 0 auto; }
 #picLandy figcaption { font-family: 'Inter', sans-serif; margin-top: 1.5rem; font-size: 1.1rem; line-height: 1.5; }
+.application-note { margin-top: 0.8rem; font-size: 0.85rem; font-style: italic; }
 .graduation-icon { font-size: 1.2rem; vertical-align: middle; margin-right: 0.4rem; }
 .about-right {
   flex: 1; min-width: 280px; display: flex; flex-direction: column;
